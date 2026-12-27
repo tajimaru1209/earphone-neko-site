@@ -8,3 +8,4 @@ h2{font-size:22px;margin:52px 0 12px}h3{font-size:17px;margin:26px 0 4px}p{margi
 table{border-collapse:collapse;width:100%}td{padding:10px 0;border-bottom:1px solid #2a2c40}td:last-child{text-align:right;color:#a9a7ba}
 .mail{font-size:18px;word-break:break-all}.soft,footer{color:#a9a7ba}footer{margin-top:48px;font-size:14px}
 @media(max-width:480px){h1{font-size:23px}.hero img{width:72px;height:72px;border-radius:16px}}
+.store{display:inline-block;margin:18px 0 6px;background:#ffc04d;color:#0b0d1a;text-decoration:none;font-weight:700;line-height:1.4;padding:14px 24px;border-radius:12px}
